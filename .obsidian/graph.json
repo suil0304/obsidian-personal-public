@@ -53,7 +53,7 @@
       "query": "path:\"4. Archive/Resource\"  ",
       "color": {
         "a": 1,
-        "rgb": 5046272
+        "rgb": 2031616
       }
     },
     {
@@ -88,6 +88,6 @@
   "repelStrength": 12.5300416905093,
   "linkStrength": 1,
   "linkDistance": 125,
-  "scale": 0.6316046762907417,
-  "close": false
+  "scale": 0.32133638605035747,
+  "close": true
 }
