@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Resource/공부/DevOps/DORA 지표.md",
+                "file": "3. Resource/공부/개발 용어/L10n.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "DORA 지표"
+              "title": "L10n"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "3. Resource/공부/DevOps/DORA 지표.md",
+                "file": "3. Resource/공부/개발 용어/L10n.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "3. Resource/공부/DevOps/DORA 지표.md",
+                "file": "3. Resource/공부/개발 용어/L10n.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -196,7 +196,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "3. Resource/공부/DevOps/DORA 지표.md"
+                "file": "3. Resource/공부/개발 용어/L10n.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -240,8 +240,10 @@
   },
   "active": "fb96a439897d7070",
   "lastOpenFiles": [
-    "3. Resource/공부/DevOps/보안 그룹.md",
+    "3. Resource/공부/CS/컴파일 방식.md",
+    "3. Resource/공부/개발 용어/L10n.md",
     "3. Resource/공부/DevOps/DORA 지표.md",
+    "3. Resource/공부/DevOps/보안 그룹.md",
     "3. Resource/공부/DevOps/인바운드 아웃바운드.md",
     "3. Resource/공부/DevOps/VPC.md",
     "3. Resource/공부/패러다임/함수형.md",
@@ -265,10 +267,8 @@
     "3. Resource/공부/DevOps/AWS/IAM.md",
     "3. Resource/공부/DevOps/AWS/SCP.md",
     "3. Resource/공부/DevOps/AWS/README.md",
-    "3. Resource/공부/BE/JS-TS/libraries/아주 맛깔진 백엔드 npm 라이브러리 모음.md",
     "3. Resource/공부/DevOps/AWS/Untitled",
     "3. Resource/공부/DevOps/AWS",
-    "3. Resource/공부/BE/JS-TS/NestJS/파이프.md",
     "3. Resource/공부/Untitled",
     "3. Resource/공부/자료구조 및 알고리즘/자료구조/images/RL after 2.png",
     "3. Resource/공부/자료구조 및 알고리즘/자료구조/images/RL after 1.png",
