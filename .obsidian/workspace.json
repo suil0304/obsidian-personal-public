@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "feb6ffdf088b0982",
+        "id": "b99cfc2aae670c4d",
         "type": "tabs",
         "children": [
           {
-            "id": "fb96a439897d7070",
+            "id": "2137108c2312920f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Resource/공부/패러다임/함수형.md",
+                "file": "3. Resource/공부/개발 용어/도메인 특화 언어.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "함수형"
+              "title": "도메인 특화 언어"
             }
           }
         ]
@@ -238,15 +238,16 @@
       "periodic-notes:Open today": false
     }
   },
-  "active": "fb96a439897d7070",
+  "active": "2137108c2312920f",
   "lastOpenFiles": [
+    "3. Resource/공부/패러다임/함수형.md",
+    "3. Resource/공부/개발 용어/도메인 특화 언어.md",
     "3. Resource/공부/개발 용어/L10n.md",
     "3. Resource/공부/CS/컴파일 방식.md",
     "3. Resource/공부/DevOps/DORA 지표.md",
     "3. Resource/공부/DevOps/보안 그룹.md",
     "3. Resource/공부/DevOps/인바운드 아웃바운드.md",
     "3. Resource/공부/DevOps/VPC.md",
-    "3. Resource/공부/패러다임/함수형.md",
     "3. Resource/공부/개발 용어/PoC.md",
     "3. Resource/공부/BE/용어/용어.md",
     "3. Resource/공부/BE/용어/서브넷.md",
@@ -266,7 +267,6 @@
     "3. Resource/공부/DevOps/AWS/AMI.md",
     "3. Resource/공부/DevOps/AWS/IAM.md",
     "3. Resource/공부/DevOps/AWS/SCP.md",
-    "3. Resource/공부/DevOps/AWS/README.md",
     "3. Resource/공부/DevOps/AWS/Untitled",
     "3. Resource/공부/DevOps/AWS",
     "3. Resource/공부/Untitled",
