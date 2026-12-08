@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Resource/공부/개발 용어/DSL-GPL.md",
+                "file": "3. Resource/공부/패러다임/함수형.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "DSL-GPL"
+              "title": "함수형"
             }
           }
         ]
@@ -240,8 +240,8 @@
   },
   "active": "2137108c2312920f",
   "lastOpenFiles": [
-    "3. Resource/공부/개발 용어/범용.md",
     "3. Resource/공부/개발 용어/DSL-GPL.md",
+    "3. Resource/공부/개발 용어/범용.md",
     "3. Resource/공부/패러다임/함수형.md",
     "3. Resource/공부/개발 용어/L10n.md",
     "3. Resource/공부/CS/컴파일 방식.md",
