@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Resource/공부/개발 용어/도메인 특화 언어.md",
+                "file": "3. Resource/공부/개발 용어/DSL-GPL.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "도메인 특화 언어"
+              "title": "DSL-GPL"
             }
           }
         ]
@@ -240,8 +240,9 @@
   },
   "active": "2137108c2312920f",
   "lastOpenFiles": [
+    "3. Resource/공부/개발 용어/범용.md",
+    "3. Resource/공부/개발 용어/DSL-GPL.md",
     "3. Resource/공부/패러다임/함수형.md",
-    "3. Resource/공부/개발 용어/도메인 특화 언어.md",
     "3. Resource/공부/개발 용어/L10n.md",
     "3. Resource/공부/CS/컴파일 방식.md",
     "3. Resource/공부/DevOps/DORA 지표.md",
@@ -266,7 +267,6 @@
     "3. Resource/공부/DevOps/AWS/EBS.md",
     "3. Resource/공부/DevOps/AWS/AMI.md",
     "3. Resource/공부/DevOps/AWS/IAM.md",
-    "3. Resource/공부/DevOps/AWS/SCP.md",
     "3. Resource/공부/DevOps/AWS/Untitled",
     "3. Resource/공부/DevOps/AWS",
     "3. Resource/공부/Untitled",
