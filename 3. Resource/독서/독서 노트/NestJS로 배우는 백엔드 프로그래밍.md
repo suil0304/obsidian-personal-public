@@ -31,3 +31,4 @@ NestJS에 대해 생각보다 자세하게 설명하고 있어 좋았다.
 
 # 링크
 - [[3. Resource/독서/README]]
+- [[nest CLI]]
