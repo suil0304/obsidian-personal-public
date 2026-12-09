@@ -78,7 +78,7 @@ user에는 본인 이메일 넣으시면 됩니다
 
 ### [[reflect-metadata|reflect-metadata]]
 가뜩이나 동적인 JS 세계에서 더욱 동적이고 혁신적인 것을 추구하기 위해 있는 라이브러리라 이해하시면 될 것 같아요
-[[데코레이터#구버전 (TS Decorator)|구버전]] 사용하고 있는 라이브러리들은 거의 전부 이 라이브러리를 사용하고 있습니다
+[[데코레이터#구버전 (TS Decorator)|구버전 데코레이터]]를 사용하고 있는 라이브러리들은 거의 전부 이 라이브러리를 사용하고 있습니다
 
 ### [[rxjs|rxjs]]
 신기하게 생겼습니다
@@ -126,5 +126,8 @@ HTTP 요청 보내기 클라이언트 라이브러리인 axios의 NestJS 공식 
 
 ## [[@nestjs-cqrs|@nestjs/cqrs]]
 [[CQRS|CQRS]]를 NestJS에서 쉽게 구현할 수 있도록 하는 공식 NestJS 라이브러리
+
+## [[@nestjs-event-emitter|@nestjs/event-emitter]]
+말 그대로 이벤트를 흩뿌릴 수 있도록 하는 공식 NestJS 라이브러리구요
 
 # Express 계열

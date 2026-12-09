@@ -6,15 +6,15 @@ tags:
 ---
 
 # URL (Uniform Resource Locator)
-여기까지만 포함된다 보시면 됩니다
-| "https://youtube.com"
+예를 들자면 이것 전체입니다
+| "https://example.com/path1/:path2?a=2&b=3"
 
-위치를 나타내고 싶은 것이지
-정확하게 식별하라고 하는 건 아니잖아요
+이 모든게 URL이에요
+domain name만 있어야 URL인게 아니라
 
 # URI (Uniform Resource Identifier)
-예를 들자면 이것 전체입니다
-| "https://youtube.com/channel/"
+넓고 추상적인 URL의 상위 개념입니다
 
-여기에 추가로 Query Arguments 등도 포함되구요
-Path Variable도 포함됩니다
+모든 리소스를 식별 가능하도록 하는 그러한 개념이라 해봅시다
+
+URL이 이것을 구현한다고 생각하셔도 될 것 같구요
