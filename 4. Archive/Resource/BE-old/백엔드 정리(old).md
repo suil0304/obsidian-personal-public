@@ -9,7 +9,7 @@ from Notion
 > > > [!note]+ ###  1.1.1. OSI & TCP/IP
 > > > [[OSI 7계층(Open Systems Interconnection 7 Layer)]]
 > > > 
-> > > [[TCP-IP 계층 모델]]
+> > > [[4. Archive/Resource/BE-old/TCP-IP 계층 모델]]
 > > > 
 > > > > [!note]+ ###  1.1.1.1. PDU(Protocol Data Unit)
 > > > > [[Datagram]]
