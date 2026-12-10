@@ -3,6 +3,7 @@
 tags:
   - BE
   - 용어
+  - 아키텍처
 ---
 
 *Command Query Responsibility Separation*

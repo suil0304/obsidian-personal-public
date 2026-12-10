@@ -43,6 +43,13 @@
       }
     },
     {
+      "query": "path:\"3. Resource/독서/독서 노트\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14859119
+      }
+    },
+    {
       "query": "path:\"3. Resource\"  ",
       "color": {
         "a": 1,
@@ -88,6 +95,6 @@
   "repelStrength": 12.5300416905093,
   "linkStrength": 1,
   "linkDistance": 125,
-  "scale": 0.32133638605035736,
+  "scale": 0.2726859917360046,
   "close": true
 }

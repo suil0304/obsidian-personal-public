@@ -3,6 +3,7 @@
 tags:
   - BE
   - 용어
+  - 패턴
 ---
 
 *Command Query Separation*
