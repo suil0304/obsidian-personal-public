@@ -5,7 +5,7 @@ tags:
   - 용어
 ---
 
-*Open System Interconnection*
+*Open Systems Interconnection*
 
 ISO라는 곳에서 만든 계층화 모델의 전설이시구요
 여기에서 ISO는 International Organization for Standardization을 뜻하는데

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Resource/공부/BE/용어/네트워크/TCP-IP 계층 모델.md",
+                "file": "3. Resource/공부/BE/용어/네트워크/OSI 7계층 모델.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "TCP-IP 계층 모델"
+              "title": "OSI 7계층 모델"
             }
           }
         ]
@@ -240,10 +240,15 @@
   },
   "active": "89f59ebf9690a235",
   "lastOpenFiles": [
-    "3. Resource/공부/BE/용어/네트워크/TCP.md",
     "3. Resource/공부/BE/용어/네트워크/통신 프로토콜.md",
-    "3. Resource/공부/BE/용어/네트워크/TCP-IP 계층 모델.md",
+    "3. Resource/공부/BE/용어/네트워크/이더넷.md",
+    "3. Resource/공부/BE/용어/네트워크/ICMP.md",
+    "3. Resource/공부/BE/용어/네트워크/OSPF.md",
     "3. Resource/공부/BE/용어/네트워크/OSI 7계층 모델.md",
+    "3. Resource/공부/자료구조 및 알고리즘/알고리즘/다익스트라 알고리즘.md",
+    "3. Resource/공부/BE/용어/네트워크/NAT과 NAPT.md",
+    "3. Resource/공부/BE/용어/네트워크/TCP-IP 계층 모델.md",
+    "3. Resource/공부/BE/용어/네트워크/TCP.md",
     "3. Resource/공부/BE/용어/라이브러리-프레임워크/WebRTC.md",
     "3. Resource/공부/BE/용어/네트워크/엔드포인트.md",
     "3. Resource/공부/BE/용어/네트워크/스위칭.md",
@@ -263,11 +268,6 @@
     "3. Resource/공부/BE/용어/보안",
     "3. Resource/공부/BE/용어/패턴/CQS.md",
     "3. Resource/공부/BE/용어/아키텍처/CQRS.md",
-    "3. Resource/공부/BE/용어/라이브러리-프레임워크/DAO.md",
-    "3. Resource/공부/BE/용어/네트워크/VPN.md",
-    "3. Resource/공부/BE/용어/네트워크/URL과 URI.md",
-    "3. Resource/공부/BE/용어/네트워크/SD-WAN.md",
-    "3. Resource/공부/BE/용어/네트워크/LAN과 WAN.md",
     "3. Resource/공부/BE/용어/패턴",
     "3. Resource/공부/BE/용어/아키텍처",
     "3. Resource/공부/BE/용어/라이브러리-프레임워크",
