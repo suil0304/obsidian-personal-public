@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Resource/공부/BE/용어/네트워크/통신 프로토콜.md",
+                "file": "3. Resource/공부/BE/용어/네트워크/서브넷.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "통신 프로토콜"
+              "title": "서브넷"
             }
           }
         ]
@@ -240,6 +240,7 @@
   },
   "active": "6b61c1a0a7808a4a",
   "lastOpenFiles": [
+    "3. Resource/공부/BE/용어/네트워크/통신 프로토콜.md",
     "3. Resource/공부/BE/용어/네트워크/MAC 주소.md",
     "3. Resource/공부/BE/용어/장비/라우터.md",
     "3. Resource/공부/BE/용어/장비/스위칭 허브.md",
@@ -247,7 +248,6 @@
     "3. Resource/공부/BE/용어/네트워크/브로드캐스트와 멀티 캐스트.md",
     "3. Resource/공부/BE/용어/네트워크/서브넷.md",
     "3. Resource/공부/BE/용어/네트워크/IP 주소.md",
-    "3. Resource/공부/BE/용어/네트워크/통신 프로토콜.md",
     "3. Resource/공부/BE/용어/네트워크/인터네트워킹.md",
     "3. Resource/공부/BE/용어/네트워크/이더넷.md",
     "3. Resource/공부/BE/용어/네트워크/서브넷 마스크.md",
