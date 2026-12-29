@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Resource/공부/테스트/E2E 테스트.md",
+                "file": "3. Resource/공부/자료구조 및 알고리즘/알고리즘/크루스칼 알고리즘.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "E2E 테스트"
+              "title": "크루스칼 알고리즘"
             }
           }
         ]
@@ -243,15 +243,25 @@
   },
   "active": "6b61c1a0a7808a4a",
   "lastOpenFiles": [
+    "3. Resource/공부/자료구조 및 알고리즘/알고리즘/images/크루스칼 알고리즘 MST.png",
+    "3. Resource/공부/자료구조 및 알고리즘/알고리즘/images/크루스칼 알고리즘.png",
+    "3. Resource/공부/자료구조 및 알고리즘/알고리즘/PRIM 알고리즘.md",
+    "3. Resource/공부/자료구조 및 알고리즘/알고리즘/크루스칼 알고리즘.md",
+    "3. Resource/공부/자료구조 및 알고리즘/자료구조/그래프.md",
+    "3. Resource/공부/자료구조 및 알고리즘/알고리즘/다익스트라 알고리즘.md",
+    "3. Resource/공부/AI/RAG.md",
+    "3. Resource/공부/테스트/E2E 테스트.md",
+    "3. Resource/공부/먀 1",
+    "3. Resource/공부/AI",
+    "3. Resource/공부/Untitled.md",
+    "3. Resource/공부/개발 용어/스탠드얼론.md",
     "3. Resource/공부/테스트/통합 테스트.md",
     "3. Resource/공부/테스트/유닛 테스트.md",
-    "3. Resource/공부/테스트/E2E 테스트.md",
     "3. Resource/공부/테스트/새니티 테스트.md",
     "3. Resource/공부/테스트/회귀 테스트.md",
     "3. Resource/공부/테스트/스모크 테스트.md",
     "3. Resource/공부/개발 용어/직교.md",
     "3. Resource/공부/테스트",
-    "3. Resource/공부/개발 용어/Untitled.md",
     "3. Resource/공부/개발 용어/UX Flow.md",
     "3. Resource/공부/개발 용어/SRD.md",
     "3. Resource/공부/개발 용어/PoC.md",
@@ -263,13 +273,6 @@
     "3. Resource/공부/BE/용어/네트워크/XaaS.md",
     "3. Resource/공부/BE/용어/보안/IPsec.md",
     "3. Resource/공부/BE/용어/네트워크/터널.md",
-    "3. Resource/공부/BE/용어/네트워크/VPN.md",
-    "3. Resource/공부/BE/용어/네트워크/VLAN.md",
-    "3. Resource/공부/BE/용어/장비/스위칭 허브.md",
-    "3. Resource/공부/BE/용어/네트워크/OSI 7계층 모델.md",
-    "3. Resource/공부/BE/용어/네트워크/플러딩.md",
-    "3. Resource/공부/BE/용어/네트워크/NAT과 NAPT.md",
-    "3. Resource/공부/BE/용어/네트워크/포트포워딩.md",
     "3. Resource/공부/BE/용어/장비",
     "3. Resource/공부/BE/용어/보안",
     "3. Resource/공부/BE/용어/패턴",
@@ -277,8 +280,6 @@
     "3. Resource/공부/BE/용어/라이브러리-프레임워크",
     "3. Resource/공부/BE/용어/네트워크",
     "3. Resource/독서/독서 노트 둘러보기.base",
-    "3. Resource/공부/아키텍처",
-    "3. Resource/공부/DevOps/tool",
     "3. Resource/공부/자료구조 및 알고리즘/자료구조/images/RL after 2.png",
     "3. Resource/공부/자료구조 및 알고리즘/자료구조/images/RL after 1.png",
     "3. Resource/공부/자료구조 및 알고리즘/자료구조/images/RLing.png",
@@ -289,7 +290,6 @@
     "3. Resource/공부/자료구조 및 알고리즘/알고리즘/images/PRIM.png",
     "canvas/Untitled 1.canvas",
     "3. Resource/공부/디자인/웹 디자인/심리학/images/연속성의 원리 arrow.png",
-    "3. Resource/공부/디자인/웹 디자인/심리학/images/Naver Shopping.png",
     "canvas/Untitled.canvas"
   ]
 }

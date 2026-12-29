@@ -6,6 +6,9 @@ tags:
 
 간선에 가중치가 있는 그래프에 대하여 MST를 찾는 알고리즘입니다
 
+노드 기준으로 찾구요
+그래서 [[그래프#밀집 그래프|밀집 그래프]]에 유리합니다
+
 여기에서 MST는 Minimum Spanning Tree를 뜻하구요
 더 길고 정확하게 부르자면 Minimum Cost Spanning Tree입니다
 
