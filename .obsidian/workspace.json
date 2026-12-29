@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Resource/공부/BE/용어/네트워크/통신 프로토콜.md",
+                "file": "3. Resource/공부/테스트/E2E 테스트.md",
                 "mode": "source",
-                "source": true
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "통신 프로토콜"
+              "title": "E2E 테스트"
             }
           }
         ]
@@ -240,8 +243,23 @@
   },
   "active": "6b61c1a0a7808a4a",
   "lastOpenFiles": [
-    "3. Resource/공부/BE/용어/보안/SSL과 TLS.md",
+    "3. Resource/공부/테스트/통합 테스트.md",
+    "3. Resource/공부/테스트/유닛 테스트.md",
+    "3. Resource/공부/테스트/E2E 테스트.md",
+    "3. Resource/공부/테스트/새니티 테스트.md",
+    "3. Resource/공부/테스트/회귀 테스트.md",
+    "3. Resource/공부/테스트/스모크 테스트.md",
+    "3. Resource/공부/개발 용어/직교.md",
+    "3. Resource/공부/테스트",
+    "3. Resource/공부/개발 용어/Untitled.md",
+    "3. Resource/공부/개발 용어/UX Flow.md",
+    "3. Resource/공부/개발 용어/SRD.md",
+    "3. Resource/공부/개발 용어/PoC.md",
+    "3. Resource/공부/개발 용어/L10n.md",
+    "3. Resource/공부/개발 용어/DSL-GPL.md",
     "3. Resource/공부/BE/용어/네트워크/통신 프로토콜.md",
+    "2. Area/다이어리/1. 일간/2026년 12월 29일.md",
+    "3. Resource/공부/BE/용어/보안/SSL과 TLS.md",
     "3. Resource/공부/BE/용어/네트워크/XaaS.md",
     "3. Resource/공부/BE/용어/보안/IPsec.md",
     "3. Resource/공부/BE/용어/네트워크/터널.md",
@@ -252,20 +270,6 @@
     "3. Resource/공부/BE/용어/네트워크/플러딩.md",
     "3. Resource/공부/BE/용어/네트워크/NAT과 NAPT.md",
     "3. Resource/공부/BE/용어/네트워크/포트포워딩.md",
-    "3. Resource/공부/BE/용어/네트워크/도메인.md",
-    "3. Resource/공부/BE/용어/네트워크/브로드캐스트와 멀티 캐스트.md",
-    "3. Resource/공부/BE/용어/네트워크/서브넷 마스크.md",
-    "3. Resource/공부/BE/용어/네트워크/서버 형태.md",
-    "3. Resource/공부/BE/용어/네트워크/서브넷.md",
-    "3. Resource/공부/BE/용어/네트워크/MAC 주소.md",
-    "3. Resource/공부/BE/용어/장비/라우터.md",
-    "3. Resource/공부/BE/용어/네트워크/스위칭.md",
-    "3. Resource/공부/BE/용어/네트워크/IP 주소.md",
-    "3. Resource/공부/BE/용어/네트워크/인터네트워킹.md",
-    "3. Resource/공부/BE/용어/네트워크/이더넷.md",
-    "3. Resource/공부/BE/용어/네트워크/CIDR.md",
-    "3. Resource/공부/BE/용어/네트워크/TCP-IP 계층 모델.md",
-    "3. Resource/공부/BE/용어/네트워크/LAN과 WAN.md",
     "3. Resource/공부/BE/용어/장비",
     "3. Resource/공부/BE/용어/보안",
     "3. Resource/공부/BE/용어/패턴",
@@ -275,7 +279,6 @@
     "3. Resource/독서/독서 노트 둘러보기.base",
     "3. Resource/공부/아키텍처",
     "3. Resource/공부/DevOps/tool",
-    "3. Resource/공부/DevOps/AWS/Untitled",
     "3. Resource/공부/자료구조 및 알고리즘/자료구조/images/RL after 2.png",
     "3. Resource/공부/자료구조 및 알고리즘/자료구조/images/RL after 1.png",
     "3. Resource/공부/자료구조 및 알고리즘/자료구조/images/RLing.png",
