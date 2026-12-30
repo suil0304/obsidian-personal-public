@@ -28,8 +28,8 @@ Tenured Generation으로 승격되는 것을 의미한다고 하구요
 반대로 늙은이는 네임드가 많으니 메이저 GC (Major GC)가 처리합니다
 비유구요
 
-주로 메이저 GC는 [[Copying GC|Copying GC]]를 사용하는 경우가 많고
-마이너 GC는 [[Mark-and-Sweep|Mark-and-Sweep]] 등을 사용하는 경우가 많다고 하구요
+주로 메이저 GC는 [[Mark-and-Sweep|Mark-and-Sweep]]을 사용하는 경우가 많고
+마이너 GC는 [[Copying GC|Copying GC]] 등을 사용하는 경우가 많다고 하구요
 
 근데 늙은이가 젊은이를 참조하거나
 반대로 젊은이가 늙은이를 참조하는 경우가 실제 프로그래밍에서는 은근 있잖아요?

@@ -243,11 +243,11 @@
   },
   "active": "6b61c1a0a7808a4a",
   "lastOpenFiles": [
-    "3. Resource/공부/GC/실행 방식/Concurrent.md",
+    "3. Resource/공부/GC/전략/세대별 GC.md",
     "3. Resource/공부/GC/실행 방식/Parallel.md",
+    "3. Resource/공부/GC/실행 방식/Concurrent.md",
     "3. Resource/공부/GC/실행 방식/Incremental.md",
     "3. Resource/공부/GC/Old Generation에서 Young Generation으로 가는 참조를 어떻게 추적할 것인가에 대한 개념들.md",
-    "3. Resource/공부/GC/전략/세대별 GC.md",
     "3. Resource/공부/GC/전략/보수적 GC.md",
     "3. Resource/공부/GC/알고리즘/Semi-Space GC.md",
     "3. Resource/공부/GC/알고리즘",
